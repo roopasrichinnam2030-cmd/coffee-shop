@@ -30,5 +30,5 @@ coffee-shop/
 ## Author
 
 **RoopaSri**
-GitHub: https://github.com/roopasrichinnam2030
+GitHub: https://github.com/roopasrichinnam2030-cmd
 LinkedIn: https://www.linkedin.com/in/roopa-sri-chinnam
